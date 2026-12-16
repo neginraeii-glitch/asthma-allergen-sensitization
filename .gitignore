@@ -1,0 +1,6 @@
+# Never upload the study data
+*.csv
+*.Rdata
+*.RData
+.Rhistory
+.Rproj.user/
